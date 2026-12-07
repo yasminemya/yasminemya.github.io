@@ -1,0 +1,103 @@
+/*
+    Chiboub Web Solutions
+    Styles for the Classmates page (class_introductions.html).
+    Uses the color and font variables from default.css.
+*/
+
+.classmate-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    align-items: end;
+    margin-bottom: 14px;
+}
+
+.classmate-tools label {
+    display: grid;
+    gap: 4px;
+    font-weight: 600;
+}
+
+.classmate-tools input,
+.classmate-tools select {
+    min-width: 240px;
+    padding: 9px 11px;
+    background-color: var(--paper-light);
+    border: 2px solid var(--ink);
+    color: var(--ink);
+    font: inherit;
+}
+
+#classmate-status {
+    margin: 0 0 18px;
+    text-align: left;
+    font-family: var(--pixel-font);
+    font-size: 0.85rem;
+}
+
+#classmate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.classmate-card {
+    padding: 16px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+    box-shadow: var(--shadow);
+}
+
+.classmate-card:nth-child(3n + 2) {
+    background-color: var(--yellow-light);
+}
+
+.classmate-card:nth-child(3n + 3) {
+    background-color: var(--blue-light);
+}
+
+.classmate-card figure {
+    height: 220px;
+    margin: 0 0 12px;
+    overflow: hidden;
+    background-color: var(--paper);
+    border: 2px solid var(--ink);
+}
+
+.classmate-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.classmate-initials {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    margin: 0;
+    font-family: var(--pixel-font);
+    font-size: 3rem;
+}
+
+.classmate-card h4 {
+    margin: 0 0 4px;
+    font-size: 1.05rem;
+}
+
+.classmate-mascot {
+    margin: 0 0 8px;
+    font-family: var(--pixel-font);
+    font-size: 0.9rem;
+}
+
+.classmate-card blockquote {
+    margin: 8px 0 2px;
+    font-style: italic;
+}
+
+.classmate-quote-author,
+.classmate-details {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+}

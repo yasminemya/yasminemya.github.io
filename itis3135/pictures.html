@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Everything Pictures</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a class="active" href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Everything Pictures</h2>
+
+        <section class="page-hero">
+
+            <!-- pixel-label: small tag above the page intro -->
+            <div class="pixel-label">
+                <span class="dot"></span>
+                IMAGES ON THE WEB
+            </div>
+
+            <h3>Everything Pictures</h3>
+
+            <p>
+                Pixel only works in tiny sprites, so this page looks at the opposite end:
+                big photos. It uses two pictures to show what image size means in pixels
+                and in megabytes, how JPG, GIF, PNG, greyscale and black and white compare,
+                and what happens when an image is resized properly, shrunk with CSS,
+                stretched out of proportion, or enlarged past its real size.
+            </p>
+
+        </section>
+
+        <section class="picture-section">
+
+            <h3>Demonstrating Image Manipulation with a Moroccan Courtyard Photo from Pexels.com</h3>
+
+            <p>
+                I picked this photo because the tile work, carved wood and plants have a
+                lot of fine detail, which makes quality changes easy to see. It was taken
+                in Fes, Morocco by
+                <a href="https://www.pexels.com/@mesut-cicen-924584954/" target="_blank" rel="noopener noreferrer">mesut çiçen</a>,
+                whose Pexels gallery is full of Moroccan courtyards and riads. The
+                <a href="https://www.pexels.com/photo/traditional-moroccan-courtyard-with-fountain-40168592/" target="_blank" rel="noopener noreferrer">photo on Pexels</a>
+                shows a tiled fountain surrounded by tropical plants and a hanging birdcage.
+                My copy is a 1717 &times; 2576 pixel JPG that is 0.95 MB.
+            </p>
+
+            <figure class="lead-figure">
+                <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-600x900.jpg" width="600" height="900" alt="Tiled Moroccan courtyard with a marble fountain, large plants and a hanging birdcage">
+                <figcaption>A marble fountain in a tiled Moroccan courtyard, surrounded by plants. Photo by mesut çiçen on Pexels.</figcaption>
+            </figure>
+
+            <article>
+                <h4>Original Image</h4>
+                <p>Click to open the image in its original (JPG) format, or one of its converted versions. Each opens in a new tab:</p>
+                <!-- format-links: the four versions sit side by side -->
+                <ul class="format-links">
+                    <li><a href="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels.jpg" target="_blank" rel="noopener noreferrer">Original image (JPG)</a> (0.95 MB)</li>
+                    <li><a href="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels.gif" target="_blank" rel="noopener noreferrer">Original image as a GIF</a> (3.42 MB)</li>
+                    <li><a href="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-greyscale.jpg" target="_blank" rel="noopener noreferrer">Greyscale version</a> (1.02 MB)</li>
+                    <li><a href="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-blackwhite.png" target="_blank" rel="noopener noreferrer">Black and white version</a> (0.38 MB)</li>
+                </ul>
+                <p>
+                    The original is 1717 &times; 2576 pixels. The GIF is limited
+                    to 256 colors, so it loses smooth shading and is the largest file
+                    (3.42 MB). The greyscale version keeps the detail with no color,
+                    and the black and white version uses only two colors, so it relies
+                    on dot patterns (dithering) to fake grey.
+                </p>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+                <p>
+                    This is the full 1717 &times; 2576 original (0.95 MB), shrunk
+                    to 15% of its width with inline CSS. It keeps its proportions because
+                    only the width is set, but the browser still downloads the whole file
+                    just to show it small.
+                </p>
+                <figure>
+                    <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels.jpg" width="1717" height="2576" style="width: 258px; height: auto;"
+                        alt="Moroccan courtyard photo, full-size original shown small with CSS">
+                    <figcaption>Original file, displayed 258px wide with CSS (0.95 MB downloaded).</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+                <p>
+                    Here the image was resized to 600 &times; 900 before being
+                    put on the page. It looks just as sharp at this size, keeps the same
+                    proportions, and the file is only 0.2 MB instead of 0.95 MB.
+                </p>
+                <figure>
+                    <img class="proper-size" src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-600x900.jpg" width="600" height="900" alt="Moroccan courtyard photo, resized properly to 600 by 900 pixels">
+                    <figcaption>Resized to 600 &times; 900 (0.2 MB).</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+                <p>
+                    Starting from the 600 &times; 900 version, one side stays the
+                    same and the other is made 33% smaller, then 33% smaller again. Every
+                    version still matches the resized image in one dimension, but none of
+                    them look right.
+                </p>
+                <!-- stretch-row: the four distorted versions side by side -->
+                <div class="stretch-row">
+                    <figure>
+                        <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-600x603.jpg" width="600" height="603" alt="Moroccan courtyard photo, stretched out of proportion to 600 by 603 pixels">
+                        <figcaption>600 &times; 603: width kept at 600px, height squashed to 603px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-600x404.jpg" width="600" height="404" alt="Moroccan courtyard photo, stretched out of proportion to 600 by 404 pixels">
+                        <figcaption>600 &times; 404: width kept at 600px, height squashed to 404px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-402x900.jpg" width="402" height="900" alt="Moroccan courtyard photo, stretched out of proportion to 402 by 900 pixels">
+                        <figcaption>402 &times; 900: height kept at 900px, width squeezed to 402px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-269x900.jpg" width="269" height="900" alt="Moroccan courtyard photo, stretched out of proportion to 269 by 900 pixels">
+                        <figcaption>269 &times; 900: height kept at 900px, width squeezed to 269px.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+                <p>
+                    The left image is the 600 &times; 900 version. The right one was
+                    reduced to 25% (150 &times; 225) and then stretched back up with
+                    CSS. They take up the same space, but the enlarged one is blurry
+                    because the missing pixels can't be brought back.
+                </p>
+                <!-- compare-row: two images shown at the same size -->
+                <div class="compare-row">
+                    <figure>
+                        <img class="same-size" src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-600x900.jpg" width="600" height="900" alt="Moroccan courtyard photo at 600 by 900 pixels">
+                        <figcaption>600 &times; 900 shown at 300px wide: sharp.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="same-size" src="images/traditional-moroccan-courtyard-with-fountain-40168592@mesut-cicen_pexels-150x225.jpg" width="150" height="225" alt="Moroccan courtyard photo enlarged from 150 by 225 pixels">
+                        <figcaption>150 &times; 225 enlarged to 300px wide: blurry.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section class="picture-section">
+
+            <h3>Demonstrating Image Proportions with My Round Drum Photo</h3>
+
+            <p>
+                This is a photo of me holding a round frame drum. The drum is a perfect
+                circle, so it shows right away when an image is stretched: the circle turns
+                into an oval. My face and hands are next to it as the more subjective shape.
+                It's a 1320 &times; 1425 pixel JPG that is 0.22 MB.
+            </p>
+
+            <figure class="lead-figure">
+                <img src="images/round-drum-next-to-face@yasminechiboub-600x648.jpg" width="600" height="648" alt="Yasmine in a red dress and cream headscarf, resting her hands on a round frame drum">
+                <figcaption>Me holding a round frame drum in front of me, with my hands resting on top of it.</figcaption>
+            </figure>
+
+            <article>
+                <h4>Original Image</h4>
+                <p>Click to open the image in its original (JPG) format, or one of its converted versions. Each opens in a new tab:</p>
+                <!-- format-links: the four versions sit side by side -->
+                <ul class="format-links">
+                    <li><a href="images/round-drum-next-to-face@yasminechiboub.jpg" target="_blank" rel="noopener noreferrer">Original image (JPG)</a> (0.22 MB)</li>
+                    <li><a href="images/round-drum-next-to-face@yasminechiboub.gif" target="_blank" rel="noopener noreferrer">Original image as a GIF</a> (0.75 MB)</li>
+                    <li><a href="images/round-drum-next-to-face@yasminechiboub-greyscale.jpg" target="_blank" rel="noopener noreferrer">Greyscale version</a> (0.17 MB)</li>
+                    <li><a href="images/round-drum-next-to-face@yasminechiboub-blackwhite.png" target="_blank" rel="noopener noreferrer">Black and white version</a> (0.21 MB)</li>
+                </ul>
+                <p>
+                    The original is 1320 &times; 1425 pixels. The GIF is limited
+                    to 256 colors, so it loses smooth shading and is the largest file
+                    (0.75 MB). The greyscale version keeps the detail with no color,
+                    and the black and white version uses only two colors, so it relies
+                    on dot patterns (dithering) to fake grey.
+                </p>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+                <p>
+                    This is the full 1320 &times; 1425 original (0.22 MB), shrunk
+                    to 15% of its width with inline CSS. It keeps its proportions because
+                    only the width is set, but the browser still downloads the whole file
+                    just to show it small.
+                </p>
+                <figure>
+                    <img src="images/round-drum-next-to-face@yasminechiboub.jpg" width="1320" height="1425" style="width: 198px; height: auto;"
+                        alt="Photo of Yasmine with a round drum, full-size original shown small with CSS">
+                    <figcaption>Original file, displayed 198px wide with CSS (0.22 MB downloaded).</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+                <p>
+                    Here the image was resized to 600 &times; 648 before being
+                    put on the page. It looks just as sharp at this size, keeps the same
+                    proportions, and the file is only 0.06 MB instead of 0.22 MB.
+                </p>
+                <figure>
+                    <img class="proper-size" src="images/round-drum-next-to-face@yasminechiboub-600x648.jpg" width="600" height="648" alt="Photo of Yasmine with a round drum, resized properly to 600 by 648 pixels">
+                    <figcaption>Resized to 600 &times; 648 (0.06 MB).</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+                <p>
+                    Starting from the 600 &times; 648 version, one side stays the
+                    same and the other is made 33% smaller, then 33% smaller again. Every
+                    version still matches the resized image in one dimension, but none of
+                    them look right.
+                </p>
+                <!-- stretch-row: the four distorted versions side by side -->
+                <div class="stretch-row">
+                    <figure>
+                        <img src="images/round-drum-next-to-face@yasminechiboub-600x434.jpg" width="600" height="434" alt="Photo of Yasmine with a round drum, stretched out of proportion to 600 by 434 pixels">
+                        <figcaption>600 &times; 434: width kept at 600px, height squashed to 434px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/round-drum-next-to-face@yasminechiboub-600x291.jpg" width="600" height="291" alt="Photo of Yasmine with a round drum, stretched out of proportion to 600 by 291 pixels">
+                        <figcaption>600 &times; 291: width kept at 600px, height squashed to 291px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/round-drum-next-to-face@yasminechiboub-402x648.jpg" width="402" height="648" alt="Photo of Yasmine with a round drum, stretched out of proportion to 402 by 648 pixels">
+                        <figcaption>402 &times; 648: height kept at 648px, width squeezed to 402px.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/round-drum-next-to-face@yasminechiboub-269x648.jpg" width="269" height="648" alt="Photo of Yasmine with a round drum, stretched out of proportion to 269 by 648 pixels">
+                        <figcaption>269 &times; 648: height kept at 648px, width squeezed to 269px.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+                <p>
+                    The left image is the 600 &times; 648 version. The right one was
+                    reduced to 25% (150 &times; 162) and then stretched back up with
+                    CSS. They take up the same space, but the enlarged one is blurry
+                    because the missing pixels can't be brought back.
+                </p>
+                <!-- compare-row: two images shown at the same size -->
+                <div class="compare-row">
+                    <figure>
+                        <img class="same-size" src="images/round-drum-next-to-face@yasminechiboub-600x648.jpg" width="600" height="648" alt="Photo of Yasmine with a round drum at 600 by 648 pixels">
+                        <figcaption>600 &times; 648 shown at 300px wide: sharp.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="same-size" src="images/round-drum-next-to-face@yasminechiboub-150x162.jpg" width="150" height="162" alt="Photo of Yasmine with a round drum enlarged from 150 by 162 pixels">
+                        <figcaption>150 &times; 162 enlarged to 300px wide: blurry.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

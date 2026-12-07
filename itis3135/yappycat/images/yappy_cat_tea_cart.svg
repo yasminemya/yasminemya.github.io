@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320">
+  <title>The Yappy Cat tea cart with a striped awning, teapots and tea glasses</title>
+  <!-- ground -->
+  <path d="M0 300 h480" stroke="#2a2420" stroke-width="5"/>
+  <!-- awning poles -->
+  <path d="M96 70 v130 M384 70 v130" stroke="#2a2420" stroke-width="8"/>
+  <!-- awning -->
+  <path d="M70 40 h340 l-20 40 h-300 z" fill="#f6ecd9" stroke="#2a2420" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M110 40 l-10 40 M170 40 l-6 40 M230 40 v40 M290 40 l6 40 M350 40 l10 40" stroke="#c4572e" stroke-width="22"/>
+  <path d="M90 80 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 q15 18 30 0 z" fill="#c4572e" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <!-- sign -->
+  <rect x="160" y="8" width="160" height="34" rx="8" fill="#0e3b43" stroke="#2a2420" stroke-width="4"/>
+  <text x="240" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#f6ecd9" text-anchor="middle">YAPPY CAT</text>
+  <!-- counter items: teapots and glasses -->
+  <path d="M130 196 q18 -40 36 0 z" fill="#d7dad5" stroke="#2a2420" stroke-width="4"/>
+  <path d="M166 186 l18 -14" stroke="#2a2420" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 196 q18 -40 36 0 z" fill="#d7dad5" stroke="#2a2420" stroke-width="4"/>
+  <path d="M336 186 l18 -14" stroke="#2a2420" stroke-width="5" stroke-linecap="round"/>
+  <path d="M206 176 h16 l-3 20 h-10 z M232 176 h16 l-3 20 h-10 z M258 176 h16 l-3 20 h-10 z" fill="#b5651d" stroke="#2a2420" stroke-width="3"/>
+  <!-- cart body -->
+  <rect x="80" y="196" width="320" height="76" rx="6" fill="#1f5e5b" stroke="#2a2420" stroke-width="6"/>
+  <!-- zellige band -->
+  <path d="M96 214 h288 v40 h-288 z" fill="#0e3b43"/>
+  <path d="M116 234 l14 -14 l14 14 l-14 14 z M164 234 l14 -14 l14 14 l-14 14 z M212 234 l14 -14 l14 14 l-14 14 z M260 234 l14 -14 l14 14 l-14 14 z M308 234 l14 -14 l14 14 l-14 14 z M356 234 l14 -14 l14 14 l-14 14 z" fill="#c9a227"/>
+  <path d="M146 234 l8 -8 l8 8 l-8 8 z M194 234 l8 -8 l8 8 l-8 8 z M242 234 l8 -8 l8 8 l-8 8 z M290 234 l8 -8 l8 8 l-8 8 z M338 234 l8 -8 l8 8 l-8 8 z" fill="#5fa37a"/>
+  <!-- wheels -->
+  <circle cx="140" cy="280" r="20" fill="#c4572e" stroke="#2a2420" stroke-width="6"/>
+  <circle cx="340" cy="280" r="20" fill="#c4572e" stroke="#2a2420" stroke-width="6"/>
+  <circle cx="140" cy="280" r="5" fill="#2a2420"/>
+  <circle cx="340" cy="280" r="5" fill="#2a2420"/>
+  <!-- handle -->
+  <path d="M400 214 h50 v-20" fill="none" stroke="#2a2420" stroke-width="8" stroke-linecap="round"/>
+  <!-- cat peeking -->
+  <path d="M30 300 v-56 q0 -26 30 -26 q30 0 30 26 v56 z" fill="#e8963f" stroke="#2a2420" stroke-width="5"/>
+  <path d="M34 226 l6 -22 l14 16 M86 226 l-6 -22 l-14 16" fill="#e8963f" stroke="#2a2420" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="50" cy="244" r="5" fill="#2a2420"/>
+  <circle cx="70" cy="244" r="5" fill="#2a2420"/>
+  <path d="M52 258 q8 12 16 0 z" fill="#7a2a1c" stroke="#2a2420" stroke-width="3"/>
+</svg>

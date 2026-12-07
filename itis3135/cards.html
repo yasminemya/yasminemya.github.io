@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Sprite Cards</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a class="active" href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Sprite Cards</h2>
+
+        <section class="page-hero">
+
+            <!-- pixel-label: small tag above the page intro -->
+            <div class="pixel-label">
+                <span class="dot"></span>
+                THE SPRITE DECK
+            </div>
+
+            <h3>Pixel's Trading Cards</h3>
+
+            <p>
+                Every sprite in the shop gets its own card. The corners show the card's rank and suit, just like a regular deck, but the faces are Pixel's sprites.
+            </p>
+
+        </section>
+
+        <!-- playing-cards: card grid; id and card/left/middle/right classes match the freeCodeCamp project -->
+        <section id="playing-cards" aria-label="Sprite cards">
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>A</p>
+                    <p>♥</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_heart.png" width="96" height="96"
+                        alt="Pixel-art extra life heart sprite">
+                    <h4>Extra Life Heart</h4>
+                    <p>Pixel's best seller. Stick it on your water bottle and you'll never run out of lives.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>A</p>
+                    <p>♥</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>2</p>
+                    <p>★</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_star.png" width="96" height="96"
+                        alt="Pixel-art level-up star sprite">
+                    <h4>Level-Up Star</h4>
+                    <p>Given to anyone who survives a hard week of classes. Earned, never bought.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>2</p>
+                    <p>★</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>3</p>
+                    <p>■</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_book.png" width="96" height="96"
+                        alt="Pixel-art spellbook sprite">
+                    <h4>Spellbook</h4>
+                    <p>A nod to my reading hobby. The shop's bookmark line starts with this one.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>3</p>
+                    <p>■</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>4</p>
+                    <p>◆</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_cat.png" width="96" height="96"
+                        alt="Pixel-art shop cat sprite">
+                    <h4>Shop Cat</h4>
+                    <p>Based on my real cat, the shop's official supervisor of naps and keyboards.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>4</p>
+                    <p>◆</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>5</p>
+                    <p>●</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_coin.png" width="96" height="96"
+                        alt="Pixel-art pixel coin sprite">
+                    <h4>Pixel Coin</h4>
+                    <p>The shop's currency. Ten coins get you one free sticker.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>5</p>
+                    <p>●</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="left" aria-hidden="true">
+                    <p>6</p>
+                    <p>☾</p>
+                </div>
+                <div class="middle">
+                    <img src="images/sprite_moon.png" width="96" height="96"
+                        alt="Pixel-art night mode moon sprite">
+                    <h4>Night Mode Moon</h4>
+                    <p>For late-night coders. Looks best on a dark laptop lid at 2 a.m.</p>
+                </div>
+                <div class="right" aria-hidden="true">
+                    <p>6</p>
+                    <p>☾</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

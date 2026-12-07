@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yappy Cat | The Ritual</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="scripts/components.js" defer></script>
+    <script src="scripts/ritual.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- these two divs (ids site-header-slot and site-footer-slot) are placeholders:
+         scripts/components.js replaces them with components/header.html and components/footer.html -->
+    <div id="site-header-slot"></div>
+
+    <main>
+
+        <h2>The Ritual</h2>
+
+        <section>
+            <figure>
+                <img src="images/moroccan_teapot.svg" width="320" height="320" alt="A silver Moroccan teapot pouring a long stream of tea into a small glass">
+                <figcaption>The long pour is what makes the foam.</figcaption>
+            </figure>
+            <h3>How We Make It</h3>
+            <p>
+                Moroccan mint tea has a ritual to it, and we follow it for every pot.
+                It only takes a few minutes, but each step changes how the tea tastes.
+                If you watch the cart for a while, you'll see us repeat it over and over.
+            </p>
+            <ol>
+                <li><strong>Rinse the tea.</strong> A spoonful of green tea gets a quick splash of boiling water, which is poured out to take away the bitterness.</li>
+                <li><strong>Brew.</strong> Fresh boiling water goes in and the pot sits for a couple of minutes.</li>
+                <li><strong>Add the mint and sugar.</strong> A big bunch of spearmint is pushed right into the pot.</li>
+                <li><strong>Mix by pouring.</strong> We pour a glass and pour it back into the pot a few times instead of stirring.</li>
+                <li><strong>Pour high.</strong> The last pour comes from high above the glass, which makes the foam on top.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Why Three Glasses?</h3>
+            <p>
+                There's an old Moroccan saying that tea is served in three glasses: the
+                first is gentle like life, the second is strong like love, and the third
+                is bitter like death. The tea keeps steeping in the pot, so each glass
+                really does taste a little stronger than the one before.
+            </p>
+            <p>
+                That's why a full pot at Yappy Cat comes with three glasses' worth of
+                conversation built in. Most people only plan on one. Most people end up
+                staying for three.
+            </p>
+        </section>
+
+        <!-- brew-timer: countdown handled by scripts/ritual.js -->
+        <section id="brew-timer" aria-labelledby="timer-heading">
+            <h3 id="timer-heading">Brew Timer</h3>
+            <p>
+                Making a pot at home? Start the timer as soon as the fresh water goes
+                in. When it's done, add the mint and sugar and get ready to pour.
+            </p>
+            <label for="timer-length">Steeping time</label>
+            <select id="timer-length">
+                <option value="120">2 minutes (light)</option>
+                <option value="180" selected>3 minutes (classic)</option>
+                <option value="300">5 minutes (strong)</option>
+            </select>
+            <p id="timer-display" role="timer">3:00</p>
+            <p id="timer-message" aria-live="polite">Ready when you are.</p>
+            <button type="button" id="timer-start">Start</button>
+            <button type="button" id="timer-reset">Reset</button>
+        </section>
+
+    </main>
+
+    <div id="site-footer-slot"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>

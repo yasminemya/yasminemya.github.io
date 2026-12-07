@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Sprite Studio Docs</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a class="active" href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Sprite Studio Docs</h2>
+
+        <section class="page-hero">
+
+            <!-- pixel-label: small tag above the page intro -->
+            <div class="pixel-label">
+                <span class="dot"></span>
+                SPRITE STUDIO GUIDE
+            </div>
+
+            <h3>How Pixel Builds Sprites</h3>
+
+            <p>
+                The shop's technical manual: how every sprite is drawn, colored, animated, and exported using only HTML and CSS.
+            </p>
+
+        </section>
+
+        <!-- docs-layout: two columns, contents list on the left and the guide on the right -->
+        <section class="docs-layout">
+
+            <!-- navbar / nav-link / main-doc / main-section names match the freeCodeCamp project -->
+            <nav id="navbar" aria-label="Guide contents">
+                <h3>Contents</h3>
+                <a class="nav-link" href="#Introduction">Introduction</a>
+                <a class="nav-link" href="#Setting_Up_the_Grid">Setting Up the Grid</a>
+                <a class="nav-link" href="#Choosing_a_Palette">Choosing a Palette</a>
+                <a class="nav-link" href="#Drawing_With_Box_Shadow">Drawing With Box Shadow</a>
+                <a class="nav-link" href="#Keeping_Pixels_Sharp">Keeping Pixels Sharp</a>
+                <a class="nav-link" href="#Animating_a_Sprite">Animating a Sprite</a>
+                <a class="nav-link" href="#Exporting_for_the_Shop">Exporting for the Shop</a>
+            </nav>
+
+            <div id="main-doc">
+
+            <section class="main-section" id="Introduction">
+                <h3>Introduction</h3>
+
+                <p>
+                    Every product in Pixel's shop starts life as a sprite: a tiny
+                    picture drawn on a grid, one square at a time. This guide shows
+                    how the shop builds sprites with plain HTML and CSS, so they stay
+                    sharp at any size and need no drawing program.
+                </p>
+                <p>
+                    You only need a text editor and a browser. Each section builds on
+                    the one before it, from an empty grid to an animated sprite.
+                </p>
+                <figure>
+                    <img src="images/pixel_mascot.png" width="192" height="192"
+                        alt="Pixel, a 16 by 16 pixel-art character">
+                    <figcaption>Pixel, drawn on a 16 &times; 16 grid</figcaption>
+                </figure>
+            </section>
+
+            <section class="main-section" id="Setting_Up_the_Grid">
+                <h3>Setting Up the Grid</h3>
+
+                <p>
+                    A sprite is a square grid. Pixel's classic size is 16 by 16, so
+                    the container gets sixteen equal columns with CSS Grid:
+                </p>
+                <pre><code>.sprite {
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    width: 192px;
+    aspect-ratio: 1;
+}</code></pre>
+                <p>
+                    Each child element becomes one pixel. Because the width is a whole
+                    multiple of 16, every pixel comes out exactly 12px wide.
+                </p>
+            </section>
+
+            <section class="main-section" id="Choosing_a_Palette">
+                <h3>Choosing a Palette</h3>
+
+                <p>
+                    Real game sprites used tiny palettes, and limits make art look
+                    consistent. Store the palette in custom properties so every
+                    sprite in the shop shares it:
+                </p>
+                <pre><code>:root {
+    --ink: #202426;
+    --paper: #f4f0e7;
+    --yellow: #e3bd63;
+}</code></pre>
+                <ul>
+                    <li><code>--ink</code> for outlines and eyes</li>
+                    <li><code>--paper</code> for highlights</li>
+                    <li><code>--yellow</code> for Pixel's body</li>
+                    <li>one accent color per collection, such as blue for books</li>
+                    <li>never more than six colors in one sprite</li>
+                </ul>
+            </section>
+
+            <section class="main-section" id="Drawing_With_Box_Shadow">
+                <h3>Drawing With Box Shadow</h3>
+
+                <p>
+                    For small icons, one element is enough. Make it one pixel in size
+                    and give it a <code>box-shadow</code> for every other pixel, each
+                    shadow offset by whole pixel steps:
+                </p>
+                <pre><code>.heart {
+    width: 12px;
+    height: 12px;
+    box-shadow:
+        12px 0 var(--ink),
+        24px 12px var(--ink);
+}</code></pre>
+                <p>
+                    This is how the shop's sticker previews are built. It's quick for
+                    tiny sprites but hard to edit past about twenty pixels.
+                </p>
+            </section>
+
+            <section class="main-section" id="Keeping_Pixels_Sharp">
+                <h3>Keeping Pixels Sharp</h3>
+
+                <p>
+                    Browsers smooth images when they scale them, which turns crisp
+                    pixel art into a blur. Turn that off for sprite images:
+                </p>
+                <pre><code>img.sprite {
+    image-rendering: pixelated;
+}</code></pre>
+                <p>Some more rules the shop follows:</p>
+                <ul>
+                    <li>scale by whole numbers only (2&times;, 3&times;, 6&times;)</li>
+                    <li>export at the final size instead of resizing in HTML</li>
+                    <li>always set the real <code>width</code> and <code>height</code></li>
+                </ul>
+            </section>
+
+            <section class="main-section" id="Animating_a_Sprite">
+                <h3>Animating a Sprite</h3>
+
+                <p>
+                    Pixel's blink is a two-frame animation. The <code>steps()</code>
+                    timing function jumps between frames instead of fading, which is
+                    what makes it feel like an old game:
+                </p>
+                <pre><code>@keyframes blink {
+    to { background-position: -192px 0; }
+}
+
+.pixel-blink {
+    animation: blink 1s steps(2) infinite;
+}</code></pre>
+                <p>
+                    Respect visitors who turn off motion by wrapping animations in a
+                    <code>prefers-reduced-motion</code> media query.
+                </p>
+            </section>
+
+            <section class="main-section" id="Exporting_for_the_Shop">
+                <h3>Exporting for the Shop</h3>
+
+                <p>Before a sprite goes on the shelves, it passes this checklist:</p>
+                <ol>
+                    <li>Drawn on a 16, 32, or 64 pixel grid</li>
+                    <li>Uses only colors from the shared palette</li>
+                    <li>Exported as a PNG at 6&times; scale</li>
+                    <li>Has descriptive alt text on every page it appears</li>
+                    <li>Added to the <a href="inventory.html">inventory</a> table</li>
+                </ol>
+                <p>
+                    Then Pixel gives it a trading card on the
+                    <a href="cards.html">cards</a> page, and it's officially for sale.
+                </p>
+            </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

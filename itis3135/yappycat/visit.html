@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yappy Cat | Find the Cart</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="scripts/components.js" defer></script>
+    <script src="scripts/visit.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- these two divs (ids site-header-slot and site-footer-slot) are placeholders:
+         scripts/components.js replaces them with components/header.html and components/footer.html -->
+    <div id="site-header-slot"></div>
+
+    <main>
+
+        <h2>Find the Cart</h2>
+
+        <section>
+            <figure>
+                <img src="images/fresh_mint_bunch.svg" width="320" height="320" alt="A bunch of fresh spearmint tied with red string">
+                <figcaption>We buy our mint fresh every morning.</figcaption>
+            </figure>
+            <h3>Where the Cart Parks</h3>
+            <!-- open-status: filled in by scripts/visit.js from the visitor's current day and time -->
+            <p id="open-status" aria-live="polite">Checking if we're open...</p>
+            <p>
+                Yappy Cat moves around during the week, so check here before you come
+                looking for us. If you see a striped red-and-cream awning and smell
+                fresh mint, you've found the right place.
+            </p>
+            <p>
+                We also bring the cart to events like club meetings, small weddings
+                and birthday parties. Email us at least two weeks ahead to book it.
+            </p>
+        </section>
+
+        <section>
+            <h3>Hours</h3>
+            <table id="hours-table">
+                <caption>Where to find Yappy Cat each week</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Location</th>
+                        <th scope="col">Hours</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-days="1"><td>Monday</td><td>Closed (the cat naps)</td><td>&mdash;</td></tr>
+                    <tr data-days="2,3,4"><td>Tuesday to Thursday</td><td>UNC Charlotte campus, near the Student Union</td><td>10 a.m. to 3 p.m.</td></tr>
+                    <tr data-days="5"><td>Friday</td><td>UNC Charlotte campus, near the library</td><td>10 a.m. to 1 p.m.</td></tr>
+                    <tr data-days="6"><td>Saturday</td><td>Weekend farmers market, Charlotte</td><td>8 a.m. to 1 p.m.</td></tr>
+                    <tr data-days="0"><td>Sunday</td><td>Private events only</td><td>By booking</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h3>Say Hi</h3>
+            <p>
+                Questions, event bookings, or just want to tell us your favorite blend?
+                Write to <a href="mailto:hello@yappycat.example">hello@yappycat.example</a>.
+                The cat reads every message, very slowly, out loud.
+            </p>
+        </section>
+
+    </main>
+
+    <div id="site-footer-slot"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>

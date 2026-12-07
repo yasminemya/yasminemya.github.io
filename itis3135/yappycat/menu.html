@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yappy Cat | Tea Menu</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="scripts/components.js" defer></script>
+    <script src="scripts/menu.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- these two divs (ids site-header-slot and site-footer-slot) are placeholders:
+         scripts/components.js replaces them with components/header.html and components/footer.html -->
+    <div id="site-header-slot"></div>
+
+    <main>
+
+        <h2>Tea Menu</h2>
+
+        <section>
+            <figure>
+                <img src="images/mint_tea_glass.svg" width="320" height="320" alt="A gold-trimmed glass of foamy Moroccan mint tea topped with fresh mint">
+                <figcaption>Every glass gets fresh mint on top.</figcaption>
+            </figure>
+            <h3>What We Pour</h3>
+            <p>
+                Every tea starts the same way: Chinese gunpowder green tea, fresh
+                spearmint, and a long pour. From there we change one ingredient to make
+                each blend different. Prices are per glass.
+            </p>
+            <p>
+                Ask for any tea "light" if you want less sugar. The cat will judge you
+                a little, but it'll make it anyway.
+            </p>
+        </section>
+
+        <section id="tea-menu">
+            <h3>Teas and Sweets</h3>
+            <p>
+                Mint tea is almost always served with something small and sweet, so we
+                keep a few classic Moroccan pastries on the cart too. Use the buttons to
+                see one kind at a time, and add things to your order to see the total.
+            </p>
+
+            <!-- menu-filters: buttons handled by scripts/menu.js -->
+            <div id="menu-filters" role="group" aria-label="Filter the menu">
+                <button type="button" data-filter="all">Everything</button>
+                <button type="button" data-filter="hot">Hot Teas</button>
+                <button type="button" data-filter="iced">Iced Teas</button>
+                <button type="button" data-filter="sweet">Sweets</button>
+            </div>
+
+            <!-- menu-list: items in a grid; data-category / data-price are read by scripts/menu.js; the span in each h4 holds the price -->
+            <div class="menu-list">
+                <article data-category="hot" data-price="4.00">
+                    <h4>Classic Nana Mint <span>$4.00</span></h4>
+                    <p>Gunpowder green tea, a big handful of spearmint and sugar. The original.</p>
+                </article>
+                <article data-category="hot" data-price="4.50">
+                    <h4>Orange Blossom Mint <span>$4.50</span></h4>
+                    <p>Classic mint with a splash of orange blossom water. Light and floral.</p>
+                </article>
+                <article data-category="hot" data-price="4.50">
+                    <h4>Louiza Mint <span>$4.50</span></h4>
+                    <p>Mint with lemon verbena (louiza). Calm, lemony and great in the evening.</p>
+                </article>
+                <article data-category="hot" data-price="4.50">
+                    <h4>Winter Sage Mint <span>$4.50</span></h4>
+                    <p>Mint with a sprig of sage. Warm and earthy for cold days.</p>
+                </article>
+                <article data-category="hot" data-price="5.50">
+                    <h4>Saffron Mint <span>$5.50</span></h4>
+                    <p>A few threads of saffron make it golden and a little honey-like.</p>
+                </article>
+                <article data-category="hot" data-price="4.50">
+                    <h4>Honey Mint <span>$4.50</span></h4>
+                    <p>Sweetened with local honey instead of sugar.</p>
+                </article>
+                <article data-category="hot" data-price="4.00">
+                    <h4>Unsweetened Mint <span>$4.00</span></h4>
+                    <p>All the mint, no sugar. For people who want just the leaves.</p>
+                </article>
+                <article data-category="iced" data-price="5.00">
+                    <h4>Iced Mint Lemonade <span>$5.00</span></h4>
+                    <p>Chilled mint tea with fresh lemon, poured over ice.</p>
+                </article>
+                <article data-category="iced" data-price="5.00">
+                    <h4>Iced Louiza Mint <span>$5.00</span></h4>
+                    <p>Lemon verbena mint tea, cooled down and poured over ice.</p>
+                </article>
+                <article data-category="sweet" data-price="2.00">
+                    <h4>Chebakia <span>$2.00</span></h4>
+                    <p>Flower-shaped sesame cookie dipped in honey.</p>
+                </article>
+                <article data-category="sweet" data-price="2.50">
+                    <h4>Kaab el Ghazal <span>$2.50</span></h4>
+                    <p>"Gazelle horns": crescent pastries filled with almond paste.</p>
+                </article>
+                <article data-category="sweet" data-price="1.50">
+                    <h4>Ghriba <span>$1.50</span></h4>
+                    <p>Soft, crackly almond cookie.</p>
+                </article>
+                <article data-category="sweet" data-price="3.00">
+                    <h4>Msemen with Honey <span>$3.00</span></h4>
+                    <p>Flaky square flatbread, warm off the griddle.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- order: the order list and total are filled in by scripts/menu.js -->
+        <section id="order" aria-labelledby="order-heading">
+            <h3 id="order-heading">Your Order</h3>
+            <p>
+                Build your order here before you get to the cart, then just show us
+                your screen. We'll have the kettle on.
+            </p>
+            <ul id="order-list" aria-live="polite"></ul>
+            <p>
+                <strong>Total: <output id="order-total">$0.00</output></strong>
+            </p>
+            <button type="button" id="clear-order">Clear order</button>
+        </section>
+
+    </main>
+
+    <div id="site-footer-slot"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>

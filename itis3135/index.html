@@ -7,18 +7,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
-<title>Chiboub Web Solutions | Home</title>
+<title>Yasmine's Yappy Cat | ITIS 3135 | Home</title>
 
-<script src="https://lint.page/accumulus.js"></script>
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles/default.css">
-
-<script src="https://lint.page/kit/4c1e4d.js" crossorigin="anonymous"></script>
-
-
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
 
 
 <div class="pixel-background">
@@ -44,11 +51,11 @@
                 WELCOME TO MY SITE
             </div>
 
-            <h2>
-                Building things
-                <span>one pixel</span>
-                at a time.
-            </h2>
+            <h3>
+                Building Things
+                <span>One Pixel</span>
+                at a Time.
+            </h3>
 
             <p>
                 Welcome to my ITIS 3135 website. I'm Yasmine Chiboub,
@@ -87,9 +94,9 @@
                     <div class="pixel-computer">
                         <div class="monitor">
                             <div class="screen-code">
-                                <i></i>
-                                <i></i>
-                                <i></i>
+                                <span></span>
+                                <span></span>
+                                <span></span>
                             </div>
                         </div>
 
@@ -117,6 +124,13 @@
         </div>
 
     </section>
+
+        <!-- mascot-figure: class used in default.css to show the pixel mascot as a small badge -->
+    <figure class="mascot-figure">
+        <img src="images/yappy_cat_pixel.png" width="156" height="108"
+                alt="Pixel-art Yappy Cat, an orange cat with a little speech bubble">
+        <figcaption class="pixel-caption">Meet Yappy Cat, my mascot.</figcaption>
+    </figure>
 
     <section class="intro-cards">
 

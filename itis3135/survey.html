@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Pixel Pal Survey</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a class="active" href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Pixel Pal Survey</h2>
+
+        <section class="page-hero">
+
+            <!-- pixel-label: small tag above the page intro -->
+            <div class="pixel-label">
+                <span class="dot"></span>
+                PIXEL'S SPRITE SHOP
+            </div>
+
+            <h3>Request Your Own Pixel Pal</h3>
+
+            <p>
+                Pixel is a single yellow pixel who escaped from an old handheld game and now runs a tiny sprite shop out of my laptop. Tell Pixel about yourself (or your mascot) and it will turn you into a custom pixel-art sprite called a Pixel Pal.
+            </p>
+
+        </section>
+
+        <!-- mascot-figure: class used in default.css to show the pixel mascot as a small badge -->
+        <figure class="mascot-figure">
+            <img src="images/yappy_cat_pixel.png" width="156" height="108"
+                alt="Pixel-art Yappy Cat, an orange cat with a little speech bubble">
+            <figcaption class="pixel-caption">Yappy Cat can't wait to read your answers.</figcaption>
+        </figure>
+
+
+        <!-- survey-panel: form card; ids title/description/survey-form match the freeCodeCamp project -->
+        <section class="content-panel survey-panel">
+
+            <h3 id="title">Pixel Pal Request Form</h3>
+
+            <p id="description">
+                It takes about two minutes. Fields marked with * are required.
+            </p>
+
+            <form id="survey-form">
+
+                <fieldset>
+                    <legend>About You</legend>
+
+                    <label id="name-label" for="name">Full name *</label>
+                    <input id="name" name="name" type="text" required
+                        placeholder="Yasmine Chiboub" autocomplete="name">
+
+                    <label for="preferred-name">Name you go by</label>
+                    <input id="preferred-name" name="preferred-name" type="text"
+                        placeholder="Yas" autocomplete="nickname">
+
+                    <label id="email-label" for="email">Email *</label>
+                    <input id="email" name="email" type="email" required
+                        placeholder="you@example.com" autocomplete="email">
+
+                    <label for="mascot-adjective">Mascot adjective</label>
+                    <input id="mascot-adjective" name="mascot-adjective" type="text"
+                        placeholder="Yawning">
+
+                    <label for="mascot-animal">Mascot animal</label>
+                    <input id="mascot-animal" name="mascot-animal" type="text"
+                        placeholder="Cat">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Pixel Pal</legend>
+
+                    <label id="number-label" for="number">How many Pixel Pals? (1-10)</label>
+                    <input id="number" name="number" type="number" min="1" max="10"
+                        placeholder="1">
+
+                    <label for="dropdown">Color palette</label>
+                    <select id="dropdown" name="palette">
+                        <option value="">Choose a palette</option>
+                        <option value="paper">Pixel's Paper (cream and ink)</option>
+                        <option value="ocean">Ocean Blue</option>
+                        <option value="forest">Forest Green</option>
+                        <option value="sunset">Sunset Orange</option>
+                    </select>
+
+                    <!-- choice-group: radio/checkbox lists laid out in a column -->
+                    <fieldset class="choice-group">
+                        <legend>Sprite size</legend>
+                        <label><input type="radio" name="size" value="16" checked> 16 &times; 16 (classic)</label>
+                        <label><input type="radio" name="size" value="32"> 32 &times; 32 (detailed)</label>
+                        <label><input type="radio" name="size" value="64"> 64 &times; 64 (deluxe)</label>
+                    </fieldset>
+
+                    <fieldset class="choice-group">
+                        <legend>Extras</legend>
+                        <label><input type="checkbox" name="extras" value="blink"> Blinking animation</label>
+                        <label><input type="checkbox" name="extras" value="stickers"> Sticker sheet</label>
+                        <label><input type="checkbox" name="extras" value="bookmark"> Bookmark print</label>
+                        <label><input type="checkbox" name="extras" value="wallpaper"> Matching wallpaper</label>
+                    </fieldset>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tell Pixel More</legend>
+
+                    <label for="background">A little about you (hobbies, background, what you're studying)</label>
+                    <textarea id="background" name="background" rows="5"
+                        placeholder="I'm a CS student who reads too many books and has a very bossy cat..."></textarea>
+                </fieldset>
+
+                <button id="submit" type="submit" class="pixel-button primary">Send to Pixel</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

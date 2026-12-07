@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <title>A bunch of fresh spearmint tied with string</title>
+  <path d="M150 300 q4 -110 -40 -220 M160 300 q0 -120 10 -240 M170 300 q-2 -110 58 -210" fill="none" stroke="#3d7a52" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#5fa37a" stroke="#2a2420" stroke-width="4" stroke-linejoin="round">
+    <path d="M110 80 q-44 -6 -60 -40 q42 -4 60 40 z"/>
+    <path d="M114 92 q36 -26 66 -18 q-22 30 -66 18 z"/>
+    <path d="M128 140 q-48 0 -72 -30 q44 -10 72 30 z"/>
+    <path d="M168 62 q-30 -30 -26 -56 q32 18 26 56 z"/>
+    <path d="M170 70 q24 -36 54 -40 q-12 36 -54 40 z"/>
+    <path d="M166 130 q-38 -16 -46 -46 q38 8 46 46 z"/>
+    <path d="M168 136 q30 -32 62 -30 q-16 34 -62 30 z"/>
+    <path d="M226 92 q8 -44 44 -58 q2 42 -44 58 z"/>
+    <path d="M220 110 q40 -14 70 6 q-34 24 -70 -6 z"/>
+    <path d="M198 160 q34 -24 66 -14 q-24 30 -66 14 z"/>
+  </g>
+  <g fill="none" stroke="#2a2420" stroke-width="2">
+    <path d="M104 72 l-30 -20 M152 86 l-24 4 M196 56 l18 -14 M244 80 l14 -26"/>
+  </g>
+  <!-- string -->
+  <path d="M136 250 q24 14 48 0" fill="none" stroke="#c4572e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M160 256 q-20 30 -34 34 M160 256 q16 28 32 30" fill="none" stroke="#c4572e" stroke-width="5" stroke-linecap="round"/>
+</svg>

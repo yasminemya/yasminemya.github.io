@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Sprite Inventory</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a class="active" href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Sprite Inventory</h2>
+
+        <section class="page-hero">
+
+            <!-- pixel-label: small tag above the page intro -->
+            <div class="pixel-label">
+                <span class="dot"></span>
+                STOCKROOM
+            </div>
+
+            <h3>Everything on Pixel's Shelves</h3>
+
+            <p>
+                This is the shop's live stock list for December 2026. Ratings come from customers on a three-star scale.
+            </p>
+
+        </section>
+
+        <!-- inventory-layout: puts Pixel's picture beside the table on wide screens -->
+        <section class="content-panel inventory-layout">
+
+            <figure class="inventory-mascot">
+                <img src="images/pixel_mascot.png" width="192" height="192"
+                    alt="Pixel, a small yellow square character with dot eyes">
+                <figcaption>Pixel, counting stickers</figcaption>
+            </figure>
+
+            <!-- table-wrap: lets the table scroll sideways on phones -->
+            <div class="table-wrap">
+                <table>
+                    <caption>Pixel's Sprite Shop stock, December 2026</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Collection</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Rating</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="in-stock">
+                            <td>Extra Life Heart</td>
+                            <td>Classic Arcade</td>
+                            <td>Vinyl sticker</td>
+                            <td><span class="status">In Stock</span></td>
+                            <td>
+                                <span class="rate three" role="img" aria-label="3 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="low-stock">
+                            <td>Level-Up Star</td>
+                            <td>Classic Arcade</td>
+                            <td>Enamel pin</td>
+                            <td><span class="status">Low Stock</span></td>
+                            <td>
+                                <span class="rate three" role="img" aria-label="3 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="in-stock">
+                            <td>Spellbook Bookmark</td>
+                            <td>Reading Nook</td>
+                            <td>Bookmark</td>
+                            <td><span class="status">In Stock</span></td>
+                            <td>
+                                <span class="rate two" role="img" aria-label="2 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="sold-out">
+                            <td>Shop Cat Sticker Sheet</td>
+                            <td>Shop Cat</td>
+                            <td>Sticker sheet</td>
+                            <td><span class="status">Sold Out</span></td>
+                            <td>
+                                <span class="rate three" role="img" aria-label="3 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="low-stock">
+                            <td>Pixel Coin Keychain</td>
+                            <td>Classic Arcade</td>
+                            <td>Keychain</td>
+                            <td><span class="status">Low Stock</span></td>
+                            <td>
+                                <span class="rate two" role="img" aria-label="2 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="in-stock">
+                            <td>Night Mode Moon</td>
+                            <td>Late Night Code</td>
+                            <td>Laptop decal</td>
+                            <td><span class="status">In Stock</span></td>
+                            <td>
+                                <span class="rate one" role="img" aria-label="1 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="in-stock">
+                            <td>Custom Pixel Pal (16 &times; 16)</td>
+                            <td>Pixel Pals</td>
+                            <td>Digital file</td>
+                            <td><span class="status">In Stock</span></td>
+                            <td>
+                                <span class="rate three" role="img" aria-label="3 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="sold-out">
+                            <td>Bookshelf Wallpaper</td>
+                            <td>Reading Nook</td>
+                            <td>Digital file</td>
+                            <td><span class="status">Sold Out</span></td>
+                            <td>
+                                <span class="rate two" role="img" aria-label="2 out of 3 stars">
+                                    <span></span><span></span><span></span>
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- status/rate spans in the table are styled with attribute selectors in projects.css -->
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

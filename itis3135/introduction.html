@@ -4,15 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Chiboub Web Solutions | Introduction</title>
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Introduction</title>
 
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles/default.css">
-<script src="https://lint.page/accumulus.js"></script>
-    <script src="https://lint.page/kit/4c1e4d.js" crossorigin="anonymous"></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
 
     <!-- Pixel background decoration -->
     <div class="pixel-background">
@@ -25,7 +35,7 @@
 
     <header class="site-header">
 
-        <h1 class="site-title">Yasmine's Pixel | ITIS 3135</h1>
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
 
         <div class="brand">
 
@@ -50,15 +60,23 @@
         <nav id="mainNav">
             <a href="index.html">Home</a>
             <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
             <a class="active" href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
             <a href="about.html">About</a>
-<a href="hobby/index.html">Hobby</a>        </nav>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
 
     </header>
-
-    <p class="site-tagline">
-        <em>"Building things one pixel at a time."</em>
-    </p>
 
     <main>
 
@@ -109,9 +127,9 @@
 
                     <h3>Who I Am</h3>
 
-                    <h6 class="display-name">
-                        Yasmine "Yas" Chiboub | Pixel
-                    </h6>
+                    <h4 class="display-name">
+                        Yasmine "Yas" Chiboub | Yappy Cat
+                    </h4>
 
                     <p>
                         I am a Computer Science student at UNC Charlotte and
@@ -387,9 +405,9 @@
             ■ ■ ■ ■
         </div>
 
-        <p>Chiboub Web Solutions © 2026</p>
+        <p>Chiboub Web Solutions ©2026</p>
 
-        <div class="footer-links">
+        <div class="footer-links" id="footer-links">
 
             <a href="https://webpages.charlotte.edu/ychiboub/">
                 CLT Web
@@ -427,8 +445,20 @@
 
         </div>
 
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
         <p class="footer-small">
-            Designed by Yasmine Chiboub
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
         </p>
 
     </footer>

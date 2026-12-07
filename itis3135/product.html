@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Pixel Pal</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a class="active" href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Pixel Pal</h2>
+
+        <!-- id names (header, header-img, nav-bar, video, form, email, submit) match the freeCodeCamp project -->
+        <section id="header" class="product-hero">
+
+            <img id="header-img" src="images/pixel_mascot.png" width="192" height="192"
+                alt="Pixel, the shop's yellow square mascot">
+
+            <!-- product-intro: text block beside Pixel's picture -->
+            <div class="product-intro">
+                <p class="eyebrow">PIXEL'S SPRITE SHOP PRESENTS</p>
+                <h3>Pixel Pal: You, in 256 Pixels</h3>
+                <p>
+                    A one-of-a-kind sprite of you or your mascot, hand-placed one
+                    pixel at a time. Use it as an avatar, a sticker, or a bookmark.
+                </p>
+
+                <nav id="nav-bar" aria-label="Product sections">
+                    <a class="nav-link" href="#features">Features</a>
+                    <a class="nav-link" href="#how-it-works">How It Works</a>
+                    <a class="nav-link" href="#pricing">Pricing</a>
+                </nav>
+            </div>
+
+        </section>
+
+
+        <section id="features" class="content-panel">
+
+            <h3>Features</h3>
+
+            <!-- feature-grid: three equal feature boxes -->
+            <div class="feature-grid">
+                <article>
+                    <img src="images/sprite_star.png" width="96" height="96" alt="Pixel-art star">
+                    <h4>Hand-placed pixels</h4>
+                    <p>Pixel draws every square itself. No filters, no auto-converters.</p>
+                </article>
+                <article>
+                    <img src="images/sprite_coin.png" width="96" height="96" alt="Pixel-art coin">
+                    <h4>Your palette</h4>
+                    <p>Pick from four shop palettes, all chosen to read clearly at tiny sizes.</p>
+                </article>
+                <article>
+                    <img src="images/sprite_book.png" width="96" height="96" alt="Pixel-art book">
+                    <h4>Ready for anywhere</h4>
+                    <p>You get a crisp PNG at 1&times; and 6&times;, sized for profiles, print, and stickers.</p>
+                </article>
+            </div>
+
+        </section>
+
+
+        <section id="how-it-works" class="content-panel">
+
+            <h3>How It Works</h3>
+
+            <!-- how-layout: video beside the numbered steps -->
+            <div class="how-layout">
+                <video id="video" width="320" height="240" controls muted loop playsinline>
+                    <source src="images/pixel_pal_demo.mp4" type="video/mp4">
+                    <track kind="captions" src="images/pixel_pal_demo.vtt" srclang="en" label="English">
+                    Your browser can't play this video. It shows Pixel bouncing beside sample sprites.
+                </video>
+
+                <ol>
+                    <li>Fill out the <a href="survey.html">Pixel Pal survey</a>.</li>
+                    <li>Pixel sketches your sprite on a 16 &times; 16 grid.</li>
+                    <li>You approve the sketch or ask for one round of changes.</li>
+                    <li>Your finished files arrive by email within a week.</li>
+                </ol>
+            </div>
+
+        </section>
+
+
+        <section id="pricing" class="content-panel">
+
+            <h3>Pricing</h3>
+
+            <!-- price-grid: three pricing tiers side by side -->
+            <div class="price-grid">
+                <article>
+                    <h4>Tiny Pal</h4>
+                    <p class="price">$5</p>
+                    <ul>
+                        <li>16 &times; 16 sprite</li>
+                        <li>PNG files</li>
+                    </ul>
+                </article>
+                <article class="featured-tier">
+                    <h4>Classic Pal</h4>
+                    <p class="price">$12</p>
+                    <ul>
+                        <li>32 &times; 32 sprite</li>
+                        <li>PNG files</li>
+                        <li>Printed sticker sheet</li>
+                    </ul>
+                </article>
+                <article>
+                    <h4>Deluxe Pal</h4>
+                    <p class="price">$25</p>
+                    <ul>
+                        <li>64 &times; 64 sprite</li>
+                        <li>Blinking animation</li>
+                        <li>Sticker sheet and bookmark</li>
+                    </ul>
+                </article>
+            </div>
+
+        </section>
+
+
+        <section class="content-panel signup">
+
+            <h3>Join the Pixel Post</h3>
+
+            <p>One short email a month with new sprites and shop discounts.</p>
+
+            <form id="form" action="https://www.freecodecamp.com/email-submit">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required
+                    placeholder="you@example.com" autocomplete="email">
+                <input id="submit" type="submit" value="Sign up" class="pixel-button primary">
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

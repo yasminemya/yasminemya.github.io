@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <title>Yappy Cat mascot</title>
+  <!-- speech bubble -->
+  <g transform="translate(70 -4)">
+  <path d="M188 22 h108 a18 18 0 0 1 18 18 v52 a18 18 0 0 1 -18 18 h-62 l-26 22 l6 -22 h-26 a18 18 0 0 1 -18 -18 v-52 a18 18 0 0 1 18 -18 z" fill="#f6ecd9" stroke="#2a2420" stroke-width="5"/>
+  <text x="242" y="76" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#0e3b43" text-anchor="middle">atay?</text>
+  </g>
+  <!-- ears -->
+  <path d="M58 118 L72 44 L124 92 Z" fill="#d9822b" stroke="#2a2420" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M206 92 L254 44 L266 118 Z" fill="#d9822b" stroke="#2a2420" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M74 108 L80 66 L108 92 Z" fill="#f2b8a0"/>
+  <path d="M222 92 L248 66 L252 108 Z" fill="#f2b8a0"/>
+  <!-- fez -->
+  <path d="M124 70 L132 30 L192 30 L200 70 Z" fill="#c4572e" stroke="#2a2420" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M162 30 q4 -14 22 -10" fill="none" stroke="#2a2420" stroke-width="4"/>
+  <circle cx="186" cy="20" r="6" fill="#c9a227" stroke="#2a2420" stroke-width="3"/>
+  <!-- head -->
+  <ellipse cx="162" cy="166" rx="112" ry="96" fill="#e8963f" stroke="#2a2420" stroke-width="6"/>
+  <!-- stripes -->
+  <path d="M130 76 q6 18 0 30 M162 72 v34 M194 76 q-6 18 0 30" fill="none" stroke="#b8641f" stroke-width="8" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="118" cy="150" rx="16" ry="20" fill="#2a2420"/>
+  <ellipse cx="206" cy="150" rx="16" ry="20" fill="#2a2420"/>
+  <circle cx="123" cy="143" r="6" fill="#f6ecd9"/>
+  <circle cx="211" cy="143" r="6" fill="#f6ecd9"/>
+  <!-- cheeks -->
+  <ellipse cx="92" cy="190" rx="18" ry="10" fill="#f2b8a0"/>
+  <ellipse cx="232" cy="190" rx="18" ry="10" fill="#f2b8a0"/>
+  <!-- nose + open yappy mouth -->
+  <path d="M152 178 h20 l-10 12 z" fill="#c4572e" stroke="#2a2420" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M136 200 q26 46 52 0 q-26 10 -52 0 z" fill="#7a2a1c" stroke="#2a2420" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M148 214 q14 14 28 0" fill="#e06b6b"/>
+  <!-- whiskers -->
+  <path d="M64 196 h-46 M66 210 l-42 12 M260 196 h46 M258 210 l42 12" stroke="#2a2420" stroke-width="4" stroke-linecap="round"/>
+  <!-- tea glass held up -->
+  <path d="M232 238 h40 l-6 66 h-28 z" fill="#b5651d" stroke="#2a2420" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M234 252 h36" stroke="#c9a227" stroke-width="5"/>
+  <path d="M246 236 q-4 -18 8 -24 q2 14 -4 24" fill="#5fa37a" stroke="#2a2420" stroke-width="3"/>
+  <ellipse cx="226" cy="270" rx="16" ry="12" fill="#e8963f" stroke="#2a2420" stroke-width="5"/>
+</svg>

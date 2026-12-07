@@ -1,0 +1,101 @@
+{
+  "firstName": "Yasmine",
+  "middleName": "",
+  "nickname": "Yas",
+  "lastName": "Chiboub",
+  "acknowledgment": "I understand that this is a public document, and I won't put anything here I wouldn't want anyone to see.",
+  "acknowledgmentDate": "9/1/2026",
+  "prettyNameDivider": "|",
+  "adjectives": "Yappy",
+  "animal": "Cat",
+  "img": "images/yasminewithcat.jpg",
+  "pictureAlt": "Photo of Yasmine Chiboub with her cat",
+  "caption": "Working on my computer",
+  "personalInfo": {
+    "statement": "I am a Computer Science student at UNC Charlotte and part of the Class of 2027. I enjoy learning about technology and programming, and I am interested in building my skills in software development.",
+    "personalBackground": "I am from North Carolina and have Moroccan roots. I enjoy photography, spending time with my family and friends, and being involved in student organizations.",
+    "professionalBackground": "I have experience working as an instructor and helping students learn technology and programming.",
+    "academicBackground": "Computer Science at UNC Charlotte.",
+    "primaryWorkComputer": "Windows laptop running Windows 11.",
+    "primaryWorkLocation": "At home and on campus.",
+    "alternateComputerLocation": "Desktop computer at home.",
+    "whyComputerScience": "I chose Computer Science because I enjoy technology and learning how things work. I am especially interested in web development and software development.",
+    "goals": "One of my goals is to become more comfortable with coding and gain more experience working on real projects. I also want to continue building my skills so I can use them in my future career."
+  },
+  "interests": [
+    "Web Development",
+    "Software Development",
+    "Computer Science",
+    "Technology",
+    "Programming"
+  ],
+  "courses": [
+    {
+      "department": "ANTH",
+      "courseNumber": "1501",
+      "courseTitle": "Introduction to Anthropology",
+      "reasonForTaking": "To learn about different cultures, societies, and how people live and interact."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "3112",
+      "courseTitle": "Design and Analysis of Algorithms",
+      "reasonForTaking": "To improve my problem-solving skills and learn how algorithms can be designed and analyzed."
+    },
+    {
+      "department": "ITIS",
+      "courseNumber": "3135",
+      "courseTitle": "Front-End Web Application Development",
+      "reasonForTaking": "To learn how to create websites and improve my web development skills."
+    },
+    {
+      "department": "ITIS",
+      "courseNumber": "3310",
+      "courseTitle": "Introduction to Human-Centered Computing",
+      "reasonForTaking": "To learn how technology can be designed around people's needs and experiences."
+    },
+    {
+      "department": "MATH",
+      "courseNumber": "2164",
+      "courseTitle": "Matrices and Linear Algebra",
+      "reasonForTaking": "To strengthen my mathematical and problem-solving skills for computer science."
+    },
+    {
+      "department": "WRDS",
+      "courseNumber": "1103",
+      "courseTitle": "Writing and Inquiry in Academic Contexts",
+      "reasonForTaking": "To improve my academic writing, research, and communication skills."
+    }
+  ],
+  "quote": "七転び八起き",
+  "quoteTranslation": "Fall seven times, stand up eight.",
+  "quoteAuthor": "Japanese proverb",
+  "funnyItem": "I am always trying to learn something new, especially when it comes to technology.",
+  "somethingToShare": "I enjoy learning about technology, but sometimes getting the code to work is the hardest part!",
+  "footerLinks": [
+    {
+      "label": "CLT Web",
+      "url": "https://webpages.charlotte.edu/ychiboub/"
+    },
+    {
+      "label": "GitHub.io",
+      "url": "https://yasminemya.github.io/resumeWeb/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/yasminemya"
+    },
+    {
+      "label": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/yasminemya"
+    },
+    {
+      "label": "Codecademy",
+      "url": "https://www.codecademy.com/profiles/yasminemya"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/yasmine-chiboub/"
+    }
+  ]
+}

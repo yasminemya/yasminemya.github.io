@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasmine's Yappy Cat | ITIS 3135 | Introduction Form</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/introduction_form.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--
+        About the divs, spans, classes and ids on this page:
+        - div and span elements (and their classes) are styling hooks for default.css,
+          for boxes and decorations that have no semantic element, like the
+          pixel-background squares, the pixel logo and the label boxes.
+        - class names (site-header, page-hero, content-panel and so on) apply the shared
+          Chiboub Web Solutions styles from default.css.
+        - ids (menuButton, mainNav, footer-links and form ids) are used by scripts to find
+          those elements, and by labels to point at their inputs.
+    -->
+
+    <!-- Pixel background decoration -->
+    <div class="pixel-background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <header class="site-header">
+
+        <h1 class="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
+
+        <div class="brand">
+
+            <div class="pixel-logo" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div>
+                <p class="eyebrow">ITIS 3135</p>
+                <p class="brand-name">Chiboub Web Solutions</p>
+            </div>
+
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="contract.html">Contract</a>
+            <a href="survey.html">Survey</a>
+            <a href="cards.html">Cards</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="documentation.html">Documentation</a>
+            <a href="product.html">Product</a>
+            <a href="introduction.html">Introduction</a>
+            <a class="active" href="introduction_form.html">Intro Form</a>
+            <a href="about.html">About</a>
+            <a href="pictures.html">Pictures</a>
+            <a href="class_introductions.html">Classmates</a>
+        </nav>
+
+        <p class="site-tagline">
+            <em>Building things one pixel at a time.</em>
+        </p>
+
+    </header>
+
+    <main>
+
+        <h2 class="page-title">Introduction Form</h2>
+
+        <!-- form-area: holds the form; replaced by the finished introduction after Submit -->
+        <div id="form-area">
+
+            <h3>Please Submit the Form Below.</h3>
+
+            <form id="form">
+
+                <fieldset>
+                    <legend>Name</legend>
+
+                <label for="firstName">First Name</label>
+                <input id="firstName" name="firstName" type="text" value="Yasmine" placeholder="First name" required>
+
+                <label for="middleName">Middle Name or Initial <small>(optional)</small></label>
+                <input id="middleName" name="middleName" type="text" value="" placeholder="Middle name or initial">
+
+                <label for="nickname">Nickname / Preferred Name <small>(optional)</small></label>
+                <input id="nickname" name="nickname" type="text" value="Yas" placeholder="Nickname">
+
+                <label for="lastName">Last Name</label>
+                <input id="lastName" name="lastName" type="text" value="Chiboub" placeholder="Last name" required>
+
+                <label for="prettyNameDivider">Divider</label>
+                <input id="prettyNameDivider" name="prettyNameDivider" type="text" value="|" placeholder="~, |, or ♥" required>
+
+                <label for="adjectives">Mascot Adjective</label>
+                <input id="adjectives" name="adjectives" type="text" value="Yappy" placeholder="Mascot adjective" required>
+
+                <label for="animal">Mascot Animal</label>
+                <input id="animal" name="animal" type="text" value="Cat" placeholder="Mascot animal" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Acknowledgment</legend>
+
+                <label for="acknowledgment">Acknowledgment Statement</label>
+                <textarea id="acknowledgment" name="acknowledgment" rows="2" placeholder="Acknowledgment statement" required>I understand that this is a public document, and I won&#x27;t put anything here I wouldn&#x27;t want anyone to see.</textarea>
+
+                <label for="acknowledgmentDate">Acknowledgment Date</label>
+                <input id="acknowledgmentDate" name="acknowledgmentDate" type="date" value="2026-09-01" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Picture</legend>
+                    <!-- default-picture: the image shown if no new picture is uploaded -->
+                    <img id="default-picture" src="images/yasminewithcat.jpg" width="120" height="160"
+                        alt="Current introduction picture">
+                    <label for="picture">Upload a different picture <small>(optional, keeps the current one if empty)</small></label>
+                    <input id="picture" name="picture" type="file" accept="image/*">
+
+                <label for="pictureAlt">Picture Description (alt text)</label>
+                <input id="pictureAlt" name="pictureAlt" type="text" value="Photo of Yasmine Chiboub with her cat" placeholder="Describe the picture" required>
+
+                <label for="caption">Picture Caption</label>
+                <input id="caption" name="caption" type="text" value="Working on my computer" placeholder="Picture caption" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>About You</legend>
+
+                <label for="statement">Personal Statement</label>
+                <textarea id="statement" name="statement" rows="4" placeholder="A few sentences about you" required>I am a Computer Science student at UNC Charlotte and part of the Class of 2027. I enjoy learning about technology and programming, and I am interested in building my skills in software development.</textarea>
+
+                <label for="personalBackground">Personal Background</label>
+                <textarea id="personalBackground" name="personalBackground" rows="3" placeholder="Personal background" required>I am from North Carolina and have Moroccan roots. I enjoy photography, spending time with my family and friends, and being involved in student organizations.</textarea>
+
+                <label for="professionalBackground">Professional Background</label>
+                <textarea id="professionalBackground" name="professionalBackground" rows="3" placeholder="Professional background" required>I have experience working as an instructor and helping students learn technology and programming.</textarea>
+
+                <label for="academicBackground">Academic Background</label>
+                <textarea id="academicBackground" name="academicBackground" rows="3" placeholder="Academic background" required>Computer Science at UNC Charlotte.</textarea>
+
+                <label for="primaryWorkComputer">Primary Work Computer</label>
+                <textarea id="primaryWorkComputer" name="primaryWorkComputer" rows="2" placeholder="Computer and operating system" required>Windows laptop running Windows 11.</textarea>
+
+                <label for="primaryWorkLocation">Primary Work Location</label>
+                <textarea id="primaryWorkLocation" name="primaryWorkLocation" rows="2" placeholder="Where you usually work" required>At home and on campus.</textarea>
+
+                <label for="alternateComputerLocation">Alternate Computer &amp; Location</label>
+                <textarea id="alternateComputerLocation" name="alternateComputerLocation" rows="2" placeholder="Backup computer and place" required>Desktop computer at home.</textarea>
+
+                <label for="whyComputerScience">Why Computer Science?</label>
+                <textarea id="whyComputerScience" name="whyComputerScience" rows="3" placeholder="Why you chose your major" required>I chose Computer Science because I enjoy technology and learning how things work. I am especially interested in web development and software development.</textarea>
+
+                <label for="goals">My Goals</label>
+                <textarea id="goals" name="goals" rows="3" placeholder="Your goals" required>One of my goals is to become more comfortable with coding and gain more experience working on real projects. I also want to continue building my skills so I can use them in my future career.</textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Interests</legend>
+
+                <label for="interest1">Interest 1</label>
+                <input id="interest1" name="interest1" type="text" value="Web Development" placeholder="An interest" required>
+                <label for="interest2">Interest 2</label>
+                <input id="interest2" name="interest2" type="text" value="Software Development" placeholder="An interest" required>
+                <label for="interest3">Interest 3</label>
+                <input id="interest3" name="interest3" type="text" value="Computer Science" placeholder="An interest" required>
+                <label for="interest4">Interest 4</label>
+                <input id="interest4" name="interest4" type="text" value="Technology" placeholder="An interest" required>
+                <label for="interest5">Interest 5</label>
+                <input id="interest5" name="interest5" type="text" value="Programming" placeholder="An interest" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Courses</legend>
+                    <!-- courses: one course-row per course; rows are added and deleted with scripts/introduction.js -->
+                    <div id="courses">
+                    <div class="course-row">
+                        <input name="department" type="text" value="ANTH" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="1501" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Introduction to Anthropology" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To learn about different cultures, societies, and how people live and interact." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    <div class="course-row">
+                        <input name="department" type="text" value="ITCS" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="3112" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Design and Analysis of Algorithms" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To improve my problem-solving skills and learn how algorithms can be designed and analyzed." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    <div class="course-row">
+                        <input name="department" type="text" value="ITIS" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="3135" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Front-End Web Application Development" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To learn how to create websites and improve my web development skills." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    <div class="course-row">
+                        <input name="department" type="text" value="ITIS" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="3310" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Introduction to Human-Centered Computing" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To learn how technology can be designed around people&#x27;s needs and experiences." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    <div class="course-row">
+                        <input name="department" type="text" value="MATH" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="2164" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Matrices and Linear Algebra" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To strengthen my mathematical and problem-solving skills for computer science." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    <div class="course-row">
+                        <input name="department" type="text" value="WRDS" placeholder="Dept (ITIS)" aria-label="Department" required>
+                        <input name="courseNumber" type="text" value="1103" placeholder="Number (3135)" aria-label="Course number" required>
+                        <input name="courseTitle" type="text" value="Writing and Inquiry in Academic Contexts" placeholder="Course name" aria-label="Course name" required>
+                        <input name="reasonForTaking" type="text" value="To improve my academic writing, research, and communication skills." placeholder="Why you're taking it" aria-label="Reason for taking" required>
+                        <button type="button" class="delete-course">Delete</button>
+                    </div>
+                    </div>
+                    <button type="button" id="add-course">Add Course</button>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quote and Extras</legend>
+
+                <label for="quote">Quote</label>
+                <input id="quote" name="quote" type="text" value="七転び八起き" placeholder="A quote you like" required>
+
+                <label for="quoteTranslation">Quote Translation or Meaning <small>(optional)</small></label>
+                <input id="quoteTranslation" name="quoteTranslation" type="text" value="Fall seven times, stand up eight." placeholder="What the quote means">
+
+                <label for="quoteAuthor">Quote Author</label>
+                <input id="quoteAuthor" name="quoteAuthor" type="text" value="Japanese proverb" placeholder="Who said it" required>
+
+                <label for="funnyItem">Funny/Interesting Item to Remember Me by <small>(optional)</small></label>
+                <textarea id="funnyItem" name="funnyItem" rows="2" placeholder="Something funny or interesting">I am always trying to learn something new, especially when it comes to technology.</textarea>
+
+                <label for="somethingToShare">I'd Also Like to Share <small>(optional)</small></label>
+                <textarea id="somethingToShare" name="somethingToShare" rows="2" placeholder="Anything else">I enjoy learning about technology, but sometimes getting the code to work is the hardest part!</textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Links</legend>
+
+                <label for="link1Label">Link 1 Name</label>
+                <input id="link1Label" name="link1Label" type="text" value="CLT Web" placeholder="Link name" required>
+                <label for="link1Url">Link 1 URL</label>
+                <input id="link1Url" name="link1Url" type="url" value="https://webpages.charlotte.edu/ychiboub/" placeholder="https://..." required>
+                <label for="link2Label">Link 2 Name</label>
+                <input id="link2Label" name="link2Label" type="text" value="GitHub.io" placeholder="Link name" required>
+                <label for="link2Url">Link 2 URL</label>
+                <input id="link2Url" name="link2Url" type="url" value="https://yasminemya.github.io/resumeWeb/" placeholder="https://..." required>
+                <label for="link3Label">Link 3 Name</label>
+                <input id="link3Label" name="link3Label" type="text" value="GitHub" placeholder="Link name" required>
+                <label for="link3Url">Link 3 URL</label>
+                <input id="link3Url" name="link3Url" type="url" value="https://github.com/yasminemya" placeholder="https://..." required>
+                <label for="link4Label">Link 4 Name</label>
+                <input id="link4Label" name="link4Label" type="text" value="freeCodeCamp" placeholder="Link name" required>
+                <label for="link4Url">Link 4 URL</label>
+                <input id="link4Url" name="link4Url" type="url" value="https://www.freecodecamp.org/yasminemya" placeholder="https://..." required>
+                <label for="link5Label">Link 5 Name</label>
+                <input id="link5Label" name="link5Label" type="text" value="Codecademy" placeholder="Link name" required>
+                <label for="link5Url">Link 5 URL</label>
+                <input id="link5Url" name="link5Url" type="url" value="https://www.codecademy.com/profiles/yasminemya" placeholder="https://..." required>
+                <label for="link6Label">Link 6 Name</label>
+                <input id="link6Label" name="link6Label" type="text" value="LinkedIn" placeholder="Link name" required>
+                <label for="link6Url">Link 6 URL</label>
+                <input id="link6Url" name="link6Url" type="url" value="https://www.linkedin.com/in/yasmine-chiboub/" placeholder="https://..." required>
+                </fieldset>
+
+                <!-- form-buttons: Submit, Reset and Clear in one row -->
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                    <button type="button" id="clear-form">Clear</button>
+                    <button type="button" id="generate-html">Generate HTML</button>
+                    <button type="button" id="generate-json">Generate JSON</button>
+                    <button type="button" id="generate-xml">Generate XML</button>
+                </div>
+
+            </form>
+
+            <!-- code-output: Generate HTML / JSON / XML put their text boxes here -->
+            <div id="code-output"></div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-pixel">
+            ■ ■ ■ ■
+        </div>
+
+        <p>Chiboub Web Solutions ©2026</p>
+
+        <div class="footer-links" id="footer-links">
+
+            <a href="https://webpages.charlotte.edu/ychiboub/">
+                CLT Web
+            </a>
+
+            <span>|</span>
+
+            <a href="https://yasminemya.github.io/resumeWeb/">
+                GitHub.io
+            </a>
+
+            <span>|</span>
+
+            <a href="https://github.com/yasminemya">
+                GitHub
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.freecodecamp.org/yasminemya">
+                freeCodeCamp
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.codecademy.com/profiles/yasminemya">
+                Codecademy
+            </a>
+
+            <span>|</span>
+
+            <a href="https://www.linkedin.com/in/yasmine-chiboub/">
+                LinkedIn
+            </a>
+
+        </div>
+
+
+        <!-- other-nav: second navbar for pages that are not styled like this course site -->
+        <nav class="other-nav" aria-label="Other projects">
+            <a href="hobby/index.html">Hobby</a>
+            <a href="stuff/CrApPy%20CaT%20Page%20%F0%9F%A4%AA.htm">Crappy Page</a>
+            <a href="chiboubwebsolutions.com/index.html">Design Firm</a>
+            <a href="website_evaluations.html">Website Evaluations</a>
+            <a href="yappycat/index.html">Yappy Cat</a>
+            <a href="react/index.html">React</a>
+        </nav>
+
+        <p class="footer-small">
+            Designed by Yasmine Chiboub, Certified in
+            <a href="https://www.freecodecamp.org/certification/yasminemya/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">Responsive Web Design</a>
+        </p>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/introduction.js"></script>
+
+    <!-- Standards checker must be the last item in body -->
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+</html>

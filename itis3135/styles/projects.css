@@ -1,0 +1,593 @@
+/*
+    Chiboub Web Solutions
+    Styles for the freeCodeCamp certification project pages:
+    survey, cards, inventory, documentation, product.
+    Loaded after default.css; uses its color and font variables.
+*/
+
+
+/* =========================
+   SHARED
+========================= */
+
+.content-panel h3,
+.docs-layout h3 {
+    margin-top: 0;
+}
+
+main img {
+    image-rendering: pixelated;
+}
+
+main figure {
+    margin: 0;
+}
+
+main figcaption {
+    margin-top: 6px;
+    color: var(--muted);
+    font-family: var(--pixel-font);
+    font-size: 0.8rem;
+}
+
+
+/* =========================
+   SURVEY
+========================= */
+
+#survey-form {
+    display: grid;
+    gap: 22px;
+}
+
+#survey-form fieldset {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 18px 20px 22px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+}
+
+#survey-form legend {
+    padding: 2px 10px;
+    background-color: var(--yellow);
+    border: 2px solid var(--ink);
+    font-family: var(--pixel-font);
+    font-weight: 500;
+}
+
+#survey-form label {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+#survey-form input[type="text"],
+#survey-form input[type="email"],
+#survey-form input[type="number"],
+#survey-form select,
+#survey-form textarea {
+    width: 100%;
+    padding: 9px 11px;
+    background-color: var(--paper);
+    border: 2px solid var(--ink);
+    color: var(--ink);
+    font: inherit;
+}
+
+#survey-form input:focus,
+#survey-form select:focus,
+#survey-form textarea:focus {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+}
+
+/* nested fieldsets hold the radio buttons and checkboxes */
+#survey-form .choice-group {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background-color: var(--blue-light);
+    border-width: 2px;
+}
+
+#survey-form .choice-group legend {
+    background-color: var(--paper-light);
+}
+
+#survey-form .choice-group label {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    margin-top: 2px;
+    font-weight: 500;
+}
+
+#survey-form input[type="radio"],
+#survey-form input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+}
+
+#survey-form button {
+    justify-self: start;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+#playing-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    justify-content: center;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+    min-height: 330px;
+    padding: 12px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+    box-shadow: var(--shadow);
+}
+
+.card:nth-child(odd) {
+    background-color: var(--yellow-light);
+}
+
+.card .left,
+.card .right {
+    display: flex;
+    flex-direction: column;
+    font-family: var(--pixel-font);
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.card .left p,
+.card .right p {
+    margin: 0;
+}
+
+/* bottom corner is upside down, like a real playing card */
+.card .right {
+    transform: rotate(180deg);
+}
+
+.card .middle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+    text-align: center;
+}
+
+.card .middle h4 {
+    margin: 12px 0 6px;
+    font-size: 1.1rem;
+}
+
+.card .middle p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   INVENTORY
+========================= */
+
+.inventory-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+}
+
+caption {
+    padding-bottom: 10px;
+    text-align: left;
+    font-family: var(--pixel-font);
+    font-weight: 500;
+}
+
+th,
+td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 2px solid var(--ink);
+}
+
+thead th {
+    background-color: var(--blue);
+    color: var(--paper-light);
+}
+
+/* row colors come from the row's status class */
+tr[class="in-stock"] {
+    background-color: var(--green-light);
+}
+
+tr[class="low-stock"] {
+    background-color: var(--yellow-light);
+}
+
+tr[class="sold-out"] {
+    background-color: var(--orange-light);
+}
+
+tr[class="sold-out"] td:first-child {
+    text-decoration: line-through;
+}
+
+span[class="status"] {
+    display: inline-block;
+    padding: 2px 9px;
+    border: 2px solid var(--ink);
+    font-family: var(--pixel-font);
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+tr[class="in-stock"] span[class="status"] {
+    background-color: var(--paper-light);
+}
+
+tr[class="low-stock"] span[class="status"] {
+    background-color: var(--yellow);
+}
+
+tr[class="sold-out"] span[class="status"] {
+    background-color: var(--orange);
+}
+
+/* each rating has three empty squares; filled squares turn yellow */
+span[class~="rate"] {
+    display: inline-flex;
+    gap: 4px;
+}
+
+span[class~="rate"] > span {
+    width: 16px;
+    height: 16px;
+    background-color: var(--paper-light);
+    border: 2px solid var(--ink);
+}
+
+span[class~="one"] > span:nth-child(-n + 1),
+span[class~="two"] > span:nth-child(-n + 2),
+span[class~="three"] > span {
+    background-color: var(--yellow);
+}
+
+
+/* =========================
+   DOCUMENTATION
+========================= */
+
+.docs-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+#navbar {
+    position: sticky;
+    top: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 16px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+    box-shadow: var(--shadow);
+}
+
+#navbar h3 {
+    margin-bottom: 8px;
+    font-family: var(--pixel-font);
+}
+
+#navbar .nav-link {
+    padding: 6px 9px;
+}
+
+.main-section {
+    margin-bottom: 30px;
+    padding: 28px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+    scroll-margin-top: 20px;
+}
+
+.main-section li {
+    margin-bottom: 4px;
+}
+
+pre {
+    overflow-x: auto;
+    padding: 14px 16px;
+    background-color: var(--ink);
+    color: var(--paper);
+    border-left: 6px solid var(--yellow);
+}
+
+code {
+    font-family: var(--pixel-font);
+    font-size: 0.9rem;
+}
+
+p code,
+li code {
+    padding: 1px 5px;
+    background-color: var(--blue-light);
+}
+
+
+/* =========================
+   PRODUCT
+========================= */
+
+.product-hero {
+    display: flex;
+    gap: 34px;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: var(--yellow-light);
+    border: 3px solid var(--ink);
+    box-shadow: var(--shadow);
+}
+
+.product-hero h3 {
+    margin: 4px 0 8px;
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+#nav-bar {
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+#nav-bar .nav-link {
+    background-color: var(--paper-light);
+    border: 2px solid var(--ink);
+}
+
+.content-panel + .content-panel {
+    margin-top: 30px;
+}
+
+.feature-grid,
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-grid article,
+.price-grid article {
+    padding: 20px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+}
+
+.feature-grid h4,
+.price-grid h4 {
+    margin: 10px 0 4px;
+}
+
+.price-grid .featured-tier {
+    background-color: var(--blue-light);
+    box-shadow: var(--shadow);
+}
+
+.price {
+    margin: 0;
+    font-family: var(--pixel-font);
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.how-layout {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+#video {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid var(--ink);
+}
+
+.how-layout li {
+    margin-bottom: 8px;
+}
+
+#form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+#form label {
+    flex-basis: 100%;
+    font-weight: 600;
+}
+
+#form input[type="email"] {
+    flex: 1 1 240px;
+    padding: 10px 12px;
+    background-color: var(--paper-light);
+    border: 2px solid var(--ink);
+    color: var(--ink);
+    font: inherit;
+}
+
+#form input[type="submit"] {
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .inventory-layout,
+    .docs-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #navbar {
+        position: static;
+    }
+
+    .feature-grid,
+    .price-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-hero,
+    .how-layout {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* default.css hides the main menu on phones; these navs stay visible */
+    #navbar,
+    #nav-bar {
+        display: flex;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .card {
+        width: 100%;
+    }
+
+    .main-section {
+        padding: 20px 16px;
+    }
+
+    .product-hero {
+        padding: 22px;
+    }
+
+    .product-hero h3 {
+        font-size: 1.6rem;
+    }
+
+}
+
+
+/* =========================
+   PICTURES
+========================= */
+
+.picture-section article {
+    margin-top: 30px;
+    padding: 24px;
+    background-color: var(--paper-light);
+    border: 3px solid var(--ink);
+}
+
+.picture-section h4 {
+    margin-top: 0;
+}
+
+.picture-section img {
+    image-rendering: auto;
+}
+
+.lead-figure img,
+.proper-size {
+    max-width: 100%;
+    height: auto;
+}
+
+/* the four format links sit side by side */
+.format-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.format-links li {
+    padding: 8px 12px;
+    background-color: var(--yellow-light);
+    border: 2px solid var(--ink);
+}
+
+/* distorted images: each keeps its own (wrong) proportions inside a column */
+.stretch-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    align-items: end;
+}
+
+.stretch-row img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* both images forced to the same display width */
+.compare-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.same-size {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+main hr {
+    margin: 50px 0;
+    border: 0;
+    border-top: 3px dashed var(--ink);
+}
+
+@media (max-width: 600px) {
+
+    .stretch-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
